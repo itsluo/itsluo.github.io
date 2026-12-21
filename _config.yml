@@ -3,7 +3,7 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
+title: My Blog
 subtitle: ''
 description: ''
 keywords:
@@ -45,14 +45,14 @@ relative_link: false
 future: true
 syntax_highlighter: highlight.js
 highlight:
-  line_number: true
+  line_number: false
   auto_detect: false
   tab_replace: ''
   wrap: true
   hljs: false
 prismjs:
   preprocess: true
-  line_number: true
+  line_number: false
   tab_replace: ''
 
 # Home page setting
@@ -96,7 +96,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: landscape
+theme: tree
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
@@ -104,3 +104,34 @@ deploy:
   type: 'git'
   repo: https://github.com/itsluo/itsluo.github.io.git
   branch: gh-pages
+# Tree theme features
+siteStartYear: 2026
+website: /
+favicon: /favicon.ico
+tags: true
+categories: true
+about: true
+links:
+  github: https://github.com/itsluo
+  custom:
+    - name: 归档
+      URL: /archives/
+sidebar:
+  usePostTitle: true
+  headerPrefix: '<i class="fa fa-circle" aria-hidden="true"></i>'
+giscus:
+  enable: false
+goatcounter:
+  site_code:
+  site_counter: false
+  post_counter: false
+valine:
+  enableComment: false
+  enableCounter: false
+  appID:
+  appKey:
+  placeholder: 请输入评论
+  avatar: retro
+busuanzi: false
+searchEngine: https://www.google.com/search?q=
+homeHost: itsluo.github.io

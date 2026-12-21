@@ -1,0 +1,39 @@
+# Manual
+title: tree
+
+# support language
+language:
+  - en
+  - zh-Hans
+  - tr
+# Site navigation and optional features
+siteStartYear: 2026
+website: /
+favicon: /favicon.ico
+tags: true
+categories: true
+about: true
+links:
+  github: https://github.com/itsluo
+  custom:
+    - name: 归档
+      URL: /archives/
+sidebar:
+  usePostTitle: true
+  headerPrefix: '<i class="fa fa-circle" aria-hidden="true"></i>'
+giscus:
+  enable: false
+goatcounter:
+  site_code:
+  site_counter: false
+  post_counter: false
+valine:
+  enableComment: false
+  enableCounter: false
+  appID:
+  appKey:
+  placeholder: 请输入评论
+  avatar: retro
+busuanzi: false
+searchEngine: https://www.google.com/search?q=
+homeHost: itsluo.github.io
