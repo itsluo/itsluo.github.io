@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+	
+	<!-- title -->
+	
+	<title>
+	
+		数据结构 00 · 学习路线与选型指南 | 
+	 
+	My Blog
+	</title>
+	
+	<!-- keywords,description -->
+	
+	
+
+	<!-- favicon -->
+	
+	<link rel="shortcut icon" href="/favicon.ico">
+	
+
+
+	<!-- search -->
+	<script>
+		var searchEngine = "https://www.google.com/search?q=";
+		if(typeof searchEngine == "undefined" || searchEngine == null || searchEngine == ""){
+			searchEngine = "https://www.google.com/search?q=";
+		}
+		var homeHost = "itsluo.github.io";
+		if(typeof homeHost == "undefined" || homeHost == null || homeHost == ""){
+			homeHost = window.location.host;
+		}
+	</script>
+
+	
+	<script>
+		var headerPrefix = "<i class=\"fa fa-circle\" aria-hidden=\"true\"></i>";
+	</script>
+
+	
+<link rel="stylesheet" href="/css/main.css">
+
+	
+<link rel="stylesheet" href="https://cdn.staticfile.org/font-awesome/4.7.0/css/font-awesome.min.css">
+
+	
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@9.17.1/build/styles/darcula.min.css">
+
+	
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css">
+
+
+	
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.0/dist/jquery.min.js"></script>
+
+	
+<script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+
+	
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@9.17.1/build/highlight.min.js"></script>
+
+	
+<script src="https://cdn.jsdelivr.net/npm/jquery-pjax@2.0.1/jquery.pjax.min.js"></script>
+
+	
+<script src="/js/main.js"></script>
+
+
+	
+	
+		
+<script src="https://cdn.jsdelivr.net/npm/leancloud-storage/dist/av-min.js"></script>
+
+		
+<script src="https://cdn.jsdelivr.net/npm/valine@v1.5.1/dist/Valine.min.js"></script>
+
+	
+	
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+<body>
+	<header id="header">
+    <a id="title" href="/" class="logo">My Blog</a>
+
+	<ul id="menu">
+    
+      <li class="menu-item">
+        <a href="/about" class="menu-item-link">About</a>
+      </li>
+    
+
+    
+      <li class="menu-item">
+        <a href="/tags" class="menu-item-link">Tags</a>
+      </li>
+    
+
+    
+      <li class="menu-item">
+        <a href="/categories" class="menu-item-link">Categories</a>
+      </li>
+    
+
+    
+      
+      
+        <li class="menu-item">
+          <a href='/archives/' class="menu-item-link" target="_blank">
+            归档
+          </a>
+        </li>
+      
+    
+  
+    
+      <li class="menu-item">
+        <a href='https://github.com/itsluo' class="menu-item-link" target="_blank">
+          <i class="fa fa-github fa-2x"></i>
+        </a>
+      </li>
+    
+	</ul>
+</header>
+
+	
+<div id="sidebar">
+	<button id="sidebar-toggle" class="toggle" ><i class="fa fa-arrow-right " aria-hidden="true"></i></button>
+	
+	<div id="site-toc">
+		<input id="search-input" class="search-input" type="search" placeholder="Press Enter to search">
+		<div id="tree">
+			
+
+			
+							<ul>
+								<li class="directory">
+									<a href="#" class="directory">
+										<i class="fa fa-plus-square-o"></i>
+										生活
+									</a>
+									
+							<ul>
+								<li class="file">
+									<a href="/2026/12/13/%E7%94%9F%E6%B4%BB/20261213-%E4%BB%8A%E5%A4%A9%E6%8B%8D%E4%BA%86%E5%A9%9A%E7%BA%B1%E7%85%A7/">
+                     
+										    今天拍了婚纱照
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/20/%E7%94%9F%E6%B4%BB/20261220-%E5%92%8C%E7%88%B8%E5%A6%88%E5%91%A8%E6%9C%AB%E7%8E%A9%E6%B4%AA%E5%B4%96%E6%B4%9E/">
+                     
+										    和爸妈周末玩洪崖洞
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+								</li>
+								
+							</ul>
+			
+							<ul>
+								<li class="directory">
+									<a href="#" class="directory">
+										<i class="fa fa-plus-square-o"></i>
+										编程
+									</a>
+									
+							<ul>
+								<li class="directory">
+									<a href="#" class="directory">
+										<i class="fa fa-plus-square-o"></i>
+										SQL
+									</a>
+									
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/00-%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E7%BB%83%E4%B9%A0%E6%95%B0%E6%8D%AE%E5%BA%93/">
+                     
+										    SQL 00 · 学习路线与练习数据库
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/01-%E5%85%B3%E7%B3%BB%E6%A8%A1%E5%9E%8B%E3%80%81%E4%B8%BB%E9%94%AE%E4%B8%8E%E5%A4%96%E9%94%AE/">
+                     
+										    SQL 01 · 关系模型、主键与外键
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/02-SELECT%E3%80%81%E5%88%AB%E5%90%8D%E4%B8%8E%E8%A1%A8%E8%BE%BE%E5%BC%8F/">
+                     
+										    SQL 02 · SELECT、别名与表达式
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/03-WHERE%E3%80%81%E5%8C%BA%E9%97%B4%E4%B8%8E%E9%80%BB%E8%BE%91%E4%BC%98%E5%85%88%E7%BA%A7/">
+                     
+										    SQL 03 · WHERE、区间与逻辑优先级
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/04-NULL%E4%B8%8E%E4%B8%89%E5%80%BC%E9%80%BB%E8%BE%91/">
+                     
+										    SQL 04 · NULL 与三值逻辑
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/05-%E6%8E%92%E5%BA%8F%E3%80%81%E5%8E%BB%E9%87%8D%E4%B8%8E%E7%A8%B3%E5%AE%9A%E5%88%86%E9%A1%B5/">
+                     
+										    SQL 05 · 排序、去重与稳定分页
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/06-%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%B8%85%E6%B4%97%E4%B8%8E%E6%A8%A1%E7%B3%8A%E5%8C%B9%E9%85%8D/">
+                     
+										    SQL 06 · 字符串清洗与模糊匹配
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/07-%E6%97%A5%E6%9C%9F%E3%80%81%E6%97%B6%E9%97%B4%E4%B8%8E%E6%9C%88%E5%BA%A6%E8%BE%B9%E7%95%8C/">
+                     
+										    SQL 07 · 日期、时间与月度边界
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/08-%E8%81%9A%E5%90%88%E5%87%BD%E6%95%B0%E3%80%81%E5%88%86%E7%BB%84%E4%B8%8EHAVING/">
+                     
+										    SQL 08 · 聚合函数、分组与 HAVING
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/09-%E6%9D%A1%E4%BB%B6%E8%81%9A%E5%90%88%E4%B8%8E%E4%B8%9A%E5%8A%A1%E6%8C%87%E6%A0%87/">
+                     
+										    SQL 09 · 条件聚合与业务指标
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/10-%E5%86%85%E8%BF%9E%E6%8E%A5%E4%B8%8E%E5%A4%96%E8%BF%9E%E6%8E%A5/">
+                     
+										    SQL 10 · 内连接与外连接
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/11-%E5%A4%9A%E8%A1%A8%E8%BF%9E%E6%8E%A5%E4%B8%8E%E9%87%8D%E5%A4%8D%E8%AE%A1%E8%B4%B9/">
+                     
+										    SQL 11 · 多表连接与重复计费
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/12-%E5%AD%90%E6%9F%A5%E8%AF%A2%E3%80%81EXISTS%E4%B8%8E%E5%8F%8D%E8%BF%9E%E6%8E%A5/">
+                     
+										    SQL 12 · 子查询、EXISTS 与反连接
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/13-%E9%9B%86%E5%90%88%E8%BF%90%E7%AE%97%E4%B8%8E%E4%BC%9A%E5%91%98%E5%AF%B9%E6%AF%94/">
+                     
+										    SQL 13 · 集合运算与会员对比
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/14-%E5%85%AC%E5%85%B1%E8%A1%A8%E8%A1%A8%E8%BE%BE%E5%BC%8F%E4%B8%8E%E5%88%86%E5%B1%82%E6%9F%A5%E8%AF%A2/">
+                     
+										    SQL 14 · 公共表表达式与分层查询
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/15-%E9%80%92%E5%BD%92%E6%9F%A5%E8%AF%A2%E4%B8%8E%E6%A0%91%E5%BD%A2%E7%9B%AE%E5%BD%95/">
+                     
+										    SQL 15 · 递归查询与树形目录
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/16-%E7%AA%97%E5%8F%A3%E5%87%BD%E6%95%B0%E4%B8%8E%E6%AF%8F%E7%BB%84%E5%89%8D%E5%87%A0%E5%90%8D/">
+                     
+										    SQL 16 · 窗口函数与每组前几名
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/17-%E7%B4%AF%E8%AE%A1%E5%80%BC%E3%80%81%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%9D%87%E4%B8%8E%E7%8E%AF%E6%AF%94/">
+                     
+										    SQL 17 · 累计值、移动平均与环比
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/18-%E6%8F%92%E5%85%A5%E3%80%81%E6%9B%B4%E6%96%B0%E3%80%81%E5%88%A0%E9%99%A4%E4%B8%8EUPSERT/">
+                     
+										    SQL 18 · 插入、更新、删除与 UPSERT
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/19-%E4%BA%8B%E5%8A%A1%E3%80%81%E5%9B%9E%E6%BB%9A%E4%B8%8E%E4%BF%9D%E5%AD%98%E7%82%B9/">
+                     
+										    SQL 19 · 事务、回滚与保存点
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/20-%E8%A7%86%E5%9B%BE%E4%B8%8E%E8%A7%A6%E5%8F%91%E5%99%A8/">
+                     
+										    SQL 20 · 视图与触发器
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/21-%E8%81%94%E5%90%88%E7%B4%A2%E5%BC%95%E4%B8%8E%E6%89%A7%E8%A1%8C%E8%AE%A1%E5%88%92/">
+                     
+										    SQL 21 · 联合索引与执行计划
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/22-%E5%8F%82%E6%95%B0%E7%BB%91%E5%AE%9A%E4%B8%8EPython%E6%95%B0%E6%8D%AE%E8%AE%BF%E9%97%AE/">
+                     
+										    SQL 22 · 参数绑定与 Python 数据访问
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/23-%E7%BB%BC%E5%90%88%E9%A1%B9%E7%9B%AE-%E4%BC%9A%E5%91%98%E6%9C%88%E5%BA%A6%E7%BB%8F%E8%90%A5%E6%8A%A5%E8%A1%A8/">
+                     
+										    SQL 23 · 综合项目：会员月度经营报表
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/24-%E8%BF%9E%E7%BB%AD%E5%8C%BA%E9%97%B4%E8%AF%86%E5%88%AB%E4%B8%8E%E4%BC%9A%E8%AF%9D%E5%88%87%E5%88%86/">
+                     
+										    SQL 24 · 连续区间识别与会话切分
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/25-%E7%95%99%E5%AD%98%E7%9F%A9%E9%98%B5%E4%B8%8E%E6%9C%AA%E6%88%90%E7%86%9F%E8%A7%82%E5%AF%9F%E7%AA%97%E5%8F%A3/">
+                     
+										    SQL 25 · 留存矩阵与未成熟观察窗口
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/26-%E7%B4%A2%E5%BC%95%E5%AE%9E%E9%AA%8C-%E4%BB%8E%E9%80%90%E8%A1%8C%E8%BF%87%E6%BB%A4%E5%88%B0%E8%A6%86%E7%9B%96%E6%89%AB%E6%8F%8F/">
+                     
+										    SQL 26 · 索引实验：从逐行过滤到覆盖扫描
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/27-%E5%8F%8C%E8%BF%9E%E6%8E%A5%E5%AE%9E%E9%AA%8C-WAL%E5%BF%AB%E7%85%A7%E4%B8%8E%E4%BA%8B%E5%8A%A1%E9%87%8D%E8%AF%95/">
+                     
+										    SQL 27 · 双连接实验：WAL 快照与事务重试
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+								</li>
+								
+							</ul>
+			
+							<ul>
+								<li class="directory">
+									<a href="#" class="directory">
+										<i class="fa fa-plus-square-o"></i>
+										c++
+									</a>
+									
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/00-%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E5%AE%9E%E9%AA%8C%E7%8E%AF%E5%A2%83/">
+                     
+										    C++ 00 · 学习路线与实验环境
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/01-%E7%AC%AC%E4%B8%80%E4%B8%AA%E7%A8%8B%E5%BA%8F%E4%B8%8E%E7%BC%96%E8%AF%91%E8%BF%87%E7%A8%8B/">
+                     
+										    C++ 01 · 第一个程序与编译过程
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/02-%E5%8F%98%E9%87%8F%E3%80%81%E5%88%9D%E5%A7%8B%E5%8C%96%E4%B8%8E%E7%B1%BB%E5%9E%8B%E6%8E%A8%E5%AF%BC/">
+                     
+										    C++ 02 · 变量、初始化与类型推导
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/03-%E8%BF%90%E7%AE%97%E7%AC%A6%E3%80%81%E4%BD%8D%E6%93%8D%E4%BD%9C%E4%B8%8E%E6%BA%A2%E5%87%BA/">
+                     
+										    C++ 03 · 运算符、位操作与溢出
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/04-%E6%9D%A1%E4%BB%B6%E3%80%81%E5%BE%AA%E7%8E%AF%E4%B8%8E%E8%BE%B9%E7%95%8C%E5%A4%84%E7%90%86/">
+                     
+										    C++ 04 · 条件、循环与边界处理
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/05-%E5%87%BD%E6%95%B0%E3%80%81%E5%BC%95%E7%94%A8%E4%B8%8E%E9%87%8D%E8%BD%BD/">
+                     
+										    C++ 05 · 函数、引用与重载
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/06-%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%8E%E4%B8%A5%E6%A0%BC%E8%BE%93%E5%85%A5%E8%A7%A3%E6%9E%90/">
+                     
+										    C++ 06 · 字符串与严格输入解析
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/07-%E6%95%B0%E7%BB%84%E3%80%81%E6%8C%87%E9%92%88%E4%B8%8Espan/">
+                     
+										    C++ 07 · 数组、指针与 span
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/08-%E5%AF%B9%E8%B1%A1%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F%E3%80%81%E6%A0%88%E4%B8%8E%E5%8A%A8%E6%80%81%E5%AD%98%E5%82%A8/">
+                     
+										    C++ 08 · 对象生命周期、栈与动态存储
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/09-%E7%B1%BB%E3%80%81%E6%9E%84%E9%80%A0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%B0%81%E8%A3%85/">
+                     
+										    C++ 09 · 类、构造函数与封装
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/10-%E6%8B%B7%E8%B4%9D%E3%80%81%E7%A7%BB%E5%8A%A8%E4%B8%8E%E5%80%BC%E7%B1%BB%E5%88%AB/">
+                     
+										    C++ 10 · 拷贝、移动与值类别
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/11-%E6%99%BA%E8%83%BD%E6%8C%87%E9%92%88%E4%B8%8E%E6%89%80%E6%9C%89%E6%9D%83/">
+                     
+										    C++ 11 · 智能指针与所有权
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/12-%E7%BB%A7%E6%89%BF%E3%80%81%E8%99%9A%E5%87%BD%E6%95%B0%E4%B8%8E%E7%BB%84%E5%90%88/">
+                     
+										    C++ 12 · 继承、虚函数与组合
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/13-%E5%BC%82%E5%B8%B8%E3%80%81optional%E4%B8%8E%E9%94%99%E8%AF%AF%E4%BC%A0%E6%92%AD/">
+                     
+										    C++ 13 · 异常、optional 与错误传播
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/14-%E9%A1%BA%E5%BA%8F%E5%AE%B9%E5%99%A8%E4%B8%8E%E8%BF%AD%E4%BB%A3%E5%99%A8%E5%A4%B1%E6%95%88/">
+                     
+										    C++ 14 · 顺序容器与迭代器失效
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/15-%E5%85%B3%E8%81%94%E5%AE%B9%E5%99%A8%E4%B8%8E%E8%AF%8D%E9%A2%91%E7%BB%9F%E8%AE%A1/">
+                     
+										    C++ 15 · 关联容器与词频统计
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/16-%E6%A0%87%E5%87%86%E7%AE%97%E6%B3%95%E3%80%81Lambda%E4%B8%8E%E6%8E%92%E5%BA%8F/">
+                     
+										    C++ 16 · 标准算法、Lambda 与排序
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/17-%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E4%B8%8E%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90/">
+                     
+										    C++ 17 · 二分查找与复杂度分析
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/18-%E6%96%87%E4%BB%B6%E6%B5%81%E4%B8%8E%E9%80%90%E8%A1%8C%E5%A4%84%E7%90%86/">
+                     
+										    C++ 18 · 文件流与逐行处理
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/19-%E6%A8%A1%E6%9D%BF%E3%80%81%E6%A6%82%E5%BF%B5%E4%B8%8E%E7%BC%96%E8%AF%91%E6%9C%9F%E8%AE%A1%E7%AE%97/">
+                     
+										    C++ 19 · 模板、概念与编译期计算
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/20-%E5%AE%8C%E7%BE%8E%E8%BD%AC%E5%8F%91%E4%B8%8E%E5%8F%AF%E5%8F%98%E5%8F%82%E6%95%B0%E6%A8%A1%E6%9D%BF/">
+                     
+										    C++ 20 · 完美转发与可变参数模板
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/21-%E8%8C%83%E5%9B%B4%E3%80%81%E8%A7%86%E5%9B%BE%E4%B8%8E%E6%83%B0%E6%80%A7%E8%AE%A1%E7%AE%97/">
+                     
+										    C++ 21 · 范围、视图与惰性计算
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/22-%E6%9E%9A%E4%B8%BE%E3%80%81variant%E4%B8%8E%E7%B1%BB%E5%9E%8B%E5%AE%89%E5%85%A8%E7%8A%B6%E6%80%81%E6%9C%BA/">
+                     
+										    C++ 22 · 枚举、variant 与类型安全状态机
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/23-%E7%BA%BF%E7%A8%8B%E3%80%81%E4%BA%92%E6%96%A5%E9%94%81%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%AB%9E%E4%BA%89/">
+                     
+										    C++ 23 · 线程、互斥锁与数据竞争
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/24-%E6%9D%A1%E4%BB%B6%E5%8F%98%E9%87%8F%E4%B8%8E%E7%94%9F%E4%BA%A7%E8%80%85%E6%B6%88%E8%B4%B9%E8%80%85/">
+                     
+										    C++ 24 · 条件变量与生产者消费者
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/25-%E5%8E%9F%E5%AD%90%E6%93%8D%E4%BD%9C%E4%B8%8E%E5%86%85%E5%AD%98%E9%A1%BA%E5%BA%8F/">
+                     
+										    C++ 25 · 原子操作与内存顺序
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/26-%E8%BF%90%E7%AE%97%E7%AC%A6%E9%87%8D%E8%BD%BD%E4%B8%8E%E8%87%AA%E5%AE%9A%E4%B9%89%E5%80%BC%E7%B1%BB%E5%9E%8B/">
+                     
+										    C++ 26 · 运算符重载与自定义值类型
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/27-%E9%80%92%E5%BD%92%E3%80%81%E6%A0%88%E4%B8%8E%E6%A0%91%E7%9A%84%E9%81%8D%E5%8E%86/">
+                     
+										    C++ 27 · 递归、栈与树的遍历
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/28-%E5%A4%9A%E6%96%87%E4%BB%B6%E5%B7%A5%E7%A8%8B%E3%80%81%E9%93%BE%E6%8E%A5%E4%B8%8ECMake/">
+                     
+										    C++ 28 · 多文件工程、链接与 CMake
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/29-%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%E3%80%81%E6%96%AD%E7%82%B9%E4%B8%8E%E8%BF%90%E8%A1%8C%E6%97%B6%E6%A3%80%E6%9F%A5/">
+                     
+										    C++ 29 · 单元测试、断点与运行时检查
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/30-%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E4%B8%8E%E6%B5%8B%E9%87%8F%E6%96%B9%E6%B3%95/">
+                     
+										    C++ 30 · 性能分析与测量方法
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/31-%E7%BB%BC%E5%90%88%E9%A1%B9%E7%9B%AE-%E4%BC%A0%E6%84%9F%E5%99%A8%E6%97%A5%E5%BF%97%E7%BB%9F%E8%AE%A1%E5%99%A8/">
+                     
+										    C++ 31 · 综合项目：传感器日志统计器
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/32-%E8%AF%B7%E6%B1%82%E7%BA%A7%E5%86%85%E5%AD%98%E6%B1%A0%E4%B8%8E%E5%88%86%E9%85%8D%E5%A4%B1%E8%B4%A5%E5%AE%9E%E9%AA%8C/">
+                     
+										    C++ 32 · 请求级内存池与分配失败实验
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/33-%E7%B1%BB%E5%9E%8B%E6%93%A6%E9%99%A4%E4%B8%8E%E5%85%B7%E5%A4%87%E5%80%BC%E8%AF%AD%E4%B9%89%E7%9A%84%E5%A4%9A%E6%80%81/">
+                     
+										    C++ 33 · 类型擦除与具备值语义的多态
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/34-%E5%8D%8F%E7%A8%8B%E5%B8%A7%E7%9A%84%E6%89%80%E6%9C%89%E6%9D%83%E4%B8%8E%E5%BC%82%E5%B8%B8%E4%BC%A0%E6%92%AD/">
+                     
+										    C++ 34 · 协程帧的所有权与异常传播
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/35-%E5%8D%95%E7%94%9F%E4%BA%A7%E8%80%85%E5%8D%95%E6%B6%88%E8%B4%B9%E8%80%85%E9%98%9F%E5%88%97%E7%9A%84%E5%86%85%E5%AD%98%E9%A1%BA%E5%BA%8F/">
+                     
+										    C++ 35 · 单生产者单消费者队列的内存顺序
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+								</li>
+								
+							</ul>
+			
+							<ul>
+								<li class="directory">
+									<a href="#" class="directory">
+										<i class="fa fa-plus-square-o"></i>
+										数据结构
+									</a>
+									
+							<ul>
+								<li class="file active">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/00-%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97/">
+                     
+										    数据结构 00 · 学习路线与选型指南
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/01-%E5%A4%8D%E6%9D%82%E5%BA%A6%E4%B8%8E%E5%9D%87%E6%91%8A%E5%88%86%E6%9E%90/">
+                     
+										    数据结构 01 · 复杂度与均摊分析
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/02-%E9%A1%BA%E5%BA%8F%E8%A1%A8%E4%B8%8E%E5%8E%9F%E5%9C%B0%E5%88%A0%E9%99%A4/">
+                     
+										    数据结构 02 · 顺序表与原地删除
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/03-%E5%8D%95%E9%93%BE%E8%A1%A8%E4%B8%8E%E6%8C%87%E9%92%88%E5%8F%8D%E8%BD%AC/">
+                     
+										    数据结构 03 · 单链表与指针反转
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/04-%E5%BF%AB%E6%85%A2%E6%8C%87%E9%92%88%E4%B8%8E%E7%8E%AF%E5%85%A5%E5%8F%A3/">
+                     
+										    数据结构 04 · 快慢指针与环入口
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/05-%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8%E4%B8%8E%E8%8A%82%E7%82%B9%E8%BF%81%E7%A7%BB/">
+                     
+										    数据结构 05 · 双向链表与节点迁移
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/06-%E6%A0%88%E4%B8%8E%E6%8B%AC%E5%8F%B7%E5%8C%B9%E9%85%8D/">
+                     
+										    数据结构 06 · 栈与括号匹配
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/07-%E9%98%9F%E5%88%97%E4%B8%8E%E7%8E%AF%E5%BD%A2%E7%BC%93%E5%86%B2%E5%8C%BA/">
+                     
+										    数据结构 07 · 队列与环形缓冲区
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/08-%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97%E4%B8%8E%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3/">
+                     
+										    数据结构 08 · 单调队列与滑动窗口
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/09-%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%86%B2%E7%AA%81%E5%A4%84%E7%90%86/">
+                     
+										    数据结构 09 · 哈希表与冲突处理
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/10-%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%9B%9B%E7%A7%8D%E9%81%8D%E5%8E%86/">
+                     
+										    数据结构 10 · 二叉树的四种遍历
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/11-%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E4%B8%8E%E5%88%A0%E9%99%A4%E7%AD%96%E7%95%A5/">
+                     
+										    数据结构 11 · 二叉搜索树与删除策略
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/12-%E5%B9%B3%E8%A1%A1%E6%A0%91%E4%B8%8EAVL%E6%97%8B%E8%BD%AC/">
+                     
+										    数据结构 12 · 平衡树与 AVL 旋转
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/13-%E4%BA%8C%E5%8F%89%E5%A0%86%E4%B8%8ETopK/">
+                     
+										    数据结构 13 · 二叉堆与 Top K
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/14-%E5%AD%97%E5%85%B8%E6%A0%91%E4%B8%8E%E5%89%8D%E7%BC%80%E6%A3%80%E7%B4%A2/">
+                     
+										    数据结构 14 · 字典树与前缀检索
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/15-%E5%9B%BE%E7%9A%84%E8%A1%A8%E7%A4%BA%E4%B8%8E%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2/">
+                     
+										    数据结构 15 · 图的表示与深度优先搜索
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/16-%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2%E4%B8%8E%E8%B7%AF%E5%BE%84%E8%BF%98%E5%8E%9F/">
+                     
+										    数据结构 16 · 广度优先搜索与路径还原
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/17-%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F%E4%B8%8E%E4%BE%9D%E8%B5%96%E6%A3%80%E6%B5%8B/">
+                     
+										    数据结构 17 · 拓扑排序与依赖检测
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/18-%E4%BC%98%E5%85%88%E9%98%9F%E5%88%97%E4%B8%8EDijkstra%E6%9C%80%E7%9F%AD%E8%B7%AF/">
+                     
+										    数据结构 18 · 优先队列与 Dijkstra 最短路
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/19-%E5%B9%B6%E6%9F%A5%E9%9B%86%E4%B8%8E%E5%8A%A8%E6%80%81%E8%BF%9E%E9%80%9A%E6%80%A7/">
+                     
+										    数据结构 19 · 并查集与动态连通性
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/20-%E5%89%8D%E7%BC%80%E5%92%8C%E4%B8%8E%E6%A0%91%E7%8A%B6%E6%95%B0%E7%BB%84/">
+                     
+										    数据结构 20 · 前缀和与树状数组
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/21-%E7%BA%BF%E6%AE%B5%E6%A0%91%E4%B8%8E%E5%8C%BA%E9%97%B4%E6%9C%80%E5%A4%A7%E5%80%BC/">
+                     
+										    数据结构 21 · 线段树与区间最大值
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/22-%E7%BB%BC%E5%90%88%E9%A1%B9%E7%9B%AE-LRU%E7%BC%93%E5%AD%98/">
+                     
+										    数据结构 22 · 综合项目：LRU 缓存
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/23-%E6%87%92%E6%A0%87%E8%AE%B0%E7%BA%BF%E6%AE%B5%E6%A0%91%E4%B8%8E%E4%BB%BF%E5%B0%84%E5%8F%98%E6%8D%A2/">
+                     
+										    数据结构 23 · 懒标记线段树与仿射变换
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/24-%E6%8C%81%E4%B9%85%E5%8C%96%E7%BA%BF%E6%AE%B5%E6%A0%91%E4%B8%8E%E5%8E%86%E5%8F%B2%E5%8C%BA%E9%97%B4%E7%AC%ACK%E5%B0%8F/">
+                     
+										    数据结构 24 · 持久化线段树与历史区间第 K 小
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/25-%E5%8F%AF%E5%9B%9E%E6%BB%9A%E5%B9%B6%E6%9F%A5%E9%9B%86%E4%B8%8E%E7%A6%BB%E7%BA%BF%E5%8A%A8%E6%80%81%E8%BF%9E%E9%80%9A%E6%80%A7/">
+                     
+										    数据结构 25 · 可回滚并查集与离线动态连通性
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+							<ul>
+								<li class="file">
+									<a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/26-%E6%A0%91%E9%93%BE%E5%89%96%E5%88%86%E4%B8%8E%E8%B7%AF%E5%BE%84%E8%81%9A%E5%90%88/">
+                     
+										    数据结构 26 · 树链剖分与路径聚合
+                     
+									</a>
+								</li>
+								<div class="article-toc" style="display: none;"></div>
+							</ul>
+			
+								</li>
+								
+							</ul>
+			
+								</li>
+								
+							</ul>
+			
+		</div>
+	</div>
+</div>
+
+	<!-- 引入正文 -->
+	<div id="content" class="content">
+		<h1 id="article-title">
+	数据结构 00 · 学习路线与选型指南
+</h1>
+
+<!-- meta -->
+<div class="article-meta">
+	
+	
+
+	<span>John Doe</span>
+	<span>2026-12-22 11:00:22</span>
+
+  <div id="article-categories">
+    
+		  <span>Categories：</span>
+      
+          
+              <span>
+                  <i class="fa fa-folder" aria-hidden="true">
+                  <a href="/categories/编程/">编程</a>
+                  </i>
+                
+                  >
+                
+              </span>
+          
+      
+          
+              <span>
+                  <i class="fa fa-folder" aria-hidden="true">
+                  <a href="/categories/编程/数据结构/">数据结构</a>
+                  </i>
+                
+              </span>
+          
+      
+    
+
+    
+		    <span>Tags：</span>
+        
+            
+                <span>
+                    <i class="fa fa-tag" aria-hidden="true">
+                    <a href="/tags/学习路线/">学习路线</a>
+                    </i>
+                </span>
+            
+        
+            
+                <span>
+                    <i class="fa fa-tag" aria-hidden="true">
+                    <a href="/tags/C/">C++</a>
+                    </i>
+                </span>
+            
+        
+            
+                <span>
+                    <i class="fa fa-tag" aria-hidden="true">
+                    <a href="/tags/数据结构/">数据结构</a>
+                    </i>
+                </span>
+            
+        
+    
+  </div>
+
+</div>
+
+<!-- content -->
+<div id="article-content">
+	<p>这套课从动态数组的扩容成本讲起，最后用双向链表和哈希表实现 LRU 缓存。每篇独立提供一个 C++20 程序。建议先在纸上画出每一步的数据状态，再运行程序核对。</p>
+<span id="more"></span>
+
+<h2 id="预备知识与运行方法"><a href="#预备知识与运行方法" class="headerlink" title="预备知识与运行方法"></a>预备知识与运行方法</h2><p>先掌握函数、引用、指针、类和标准容器。需要补基础时可回到 <a href="/2026/12/22/%E7%BC%96%E7%A8%8B/c++/00-%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E5%AE%9E%E9%AA%8C%E7%8E%AF%E5%A2%83/" title="C++ 00 · 学习路线与实验环境">C++ 学习路线</a>。把任一篇的完整示例复制到单独的 main.cpp，执行以下命令。</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">g++ <span class="attr">-std</span>=c++20 <span class="attr">-g</span> <span class="attr">-Wall</span> <span class="attr">-Wextra</span> <span class="attr">-Wpedantic</span> <span class="attr">-D_GLIBCXX_ASSERTIONS</span> main.cpp <span class="attr">-o</span> demo</span><br><span class="line">./demo</span><br></pre></td></tr></table></figure>
+
+<p>示例使用 GCC 11.4 验证。最后一个宏让 libstdc++ 增加部分运行时检查。示例数据规模小、编号合法，移植到真实项目时需要检查输入范围、整数溢出与资源上限。除树状数组等明确说明的情况，下标从 0 开始。</p>
+<h2 id="先按操作选结构"><a href="#先按操作选结构" class="headerlink" title="先按操作选结构"></a>先按操作选结构</h2><table>
+<thead>
+<tr>
+<th>主要需求</th>
+<th>优先考虑</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>随机访问、尾部追加</td>
+<td>vector</td>
+<td>扩容可能使旧地址失效</td>
+</tr>
+<tr>
+<td>已知位置频繁迁移</td>
+<td>list</td>
+<td>按序号定位需要遍历</td>
+</tr>
+<tr>
+<td>撤销、嵌套匹配</td>
+<td>stack</td>
+<td>只能直接访问栈顶</td>
+</tr>
+<tr>
+<td>先进先出、两端操作</td>
+<td>queue、deque</td>
+<td>需要限制容量时考虑环形数组</td>
+</tr>
+<tr>
+<td>按键精确查找</td>
+<td>unordered_map</td>
+<td>不保证遍历顺序</td>
+</tr>
+<tr>
+<td>有序遍历、范围查找</td>
+<td>map、set</td>
+<td>比较规则要满足严格弱序</td>
+</tr>
+<tr>
+<td>反复取得最大或最小项</td>
+<td>priority_queue</td>
+<td>不能高效查找任意元素</td>
+</tr>
+<tr>
+<td>只增边的分组查询</td>
+<td>并查集</td>
+<td>不保留实际路线</td>
+</tr>
+<tr>
+<td>动态区间求和</td>
+<td>树状数组</td>
+<td>注意下标起点和更新增量</td>
+</tr>
+<tr>
+<td>动态区间最值</td>
+<td>线段树</td>
+<td>明确合并规则和空区间结果</td>
+</tr>
+</tbody></table>
+<h2 id="阅读复杂度的约定"><a href="#阅读复杂度的约定" class="headerlink" title="阅读复杂度的约定"></a>阅读复杂度的约定</h2><p>n 表示元素数，V 表示顶点数，E 表示边数。O 表示渐近上界，忽略固定倍数。辅助空间通常不包括输入和最终输出，但要计入递归调用栈。平均时间需要对输入分布作假设，均摊时间则从一串操作的总成本推导。</p>
+<h2 id="线性结构"><a href="#线性结构" class="headerlink" title="线性结构"></a>线性结构</h2><p>能画出指针和下标如何变化，解释一次昂贵操作对总成本的影响。</p>
+<ul>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/01-%E5%A4%8D%E6%9D%82%E5%BA%A6%E4%B8%8E%E5%9D%87%E6%91%8A%E5%88%86%E6%9E%90/" title="数据结构 01 · 复杂度与均摊分析">01 复杂度与均摊分析</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/02-%E9%A1%BA%E5%BA%8F%E8%A1%A8%E4%B8%8E%E5%8E%9F%E5%9C%B0%E5%88%A0%E9%99%A4/" title="数据结构 02 · 顺序表与原地删除">02 顺序表与原地删除</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/03-%E5%8D%95%E9%93%BE%E8%A1%A8%E4%B8%8E%E6%8C%87%E9%92%88%E5%8F%8D%E8%BD%AC/" title="数据结构 03 · 单链表与指针反转">03 单链表与指针反转</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/04-%E5%BF%AB%E6%85%A2%E6%8C%87%E9%92%88%E4%B8%8E%E7%8E%AF%E5%85%A5%E5%8F%A3/" title="数据结构 04 · 快慢指针与环入口">04 快慢指针与环入口</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/05-%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8%E4%B8%8E%E8%8A%82%E7%82%B9%E8%BF%81%E7%A7%BB/" title="数据结构 05 · 双向链表与节点迁移">05 双向链表与节点迁移</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/06-%E6%A0%88%E4%B8%8E%E6%8B%AC%E5%8F%B7%E5%8C%B9%E9%85%8D/" title="数据结构 06 · 栈与括号匹配">06 栈与括号匹配</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/07-%E9%98%9F%E5%88%97%E4%B8%8E%E7%8E%AF%E5%BD%A2%E7%BC%93%E5%86%B2%E5%8C%BA/" title="数据结构 07 · 队列与环形缓冲区">07 队列与环形缓冲区</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/08-%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97%E4%B8%8E%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3/" title="数据结构 08 · 单调队列与滑动窗口">08 单调队列与滑动窗口</a></li>
+</ul>
+<h2 id="查找与树"><a href="#查找与树" class="headerlink" title="查找与树"></a>查找与树</h2><p>能区分按键查找、顺序查找、前缀检索与优先级查询。</p>
+<ul>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/09-%E5%93%88%E5%B8%8C%E8%A1%A8%E4%B8%8E%E5%86%B2%E7%AA%81%E5%A4%84%E7%90%86/" title="数据结构 09 · 哈希表与冲突处理">09 哈希表与冲突处理</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/10-%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%9B%9B%E7%A7%8D%E9%81%8D%E5%8E%86/" title="数据结构 10 · 二叉树的四种遍历">10 二叉树的四种遍历</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/11-%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E4%B8%8E%E5%88%A0%E9%99%A4%E7%AD%96%E7%95%A5/" title="数据结构 11 · 二叉搜索树与删除策略">11 二叉搜索树与删除策略</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/12-%E5%B9%B3%E8%A1%A1%E6%A0%91%E4%B8%8EAVL%E6%97%8B%E8%BD%AC/" title="数据结构 12 · 平衡树与 AVL 旋转">12 平衡树与 AVL 旋转</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/13-%E4%BA%8C%E5%8F%89%E5%A0%86%E4%B8%8ETopK/" title="数据结构 13 · 二叉堆与 Top K">13 二叉堆与 Top K</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/14-%E5%AD%97%E5%85%B8%E6%A0%91%E4%B8%8E%E5%89%8D%E7%BC%80%E6%A3%80%E7%B4%A2/" title="数据结构 14 · 字典树与前缀检索">14 字典树与前缀检索</a></li>
+</ul>
+<h2 id="图论"><a href="#图论" class="headerlink" title="图论"></a>图论</h2><p>能根据边权、方向和查询目标选择遍历、最短路或连通性算法。</p>
+<ul>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/15-%E5%9B%BE%E7%9A%84%E8%A1%A8%E7%A4%BA%E4%B8%8E%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2/" title="数据结构 15 · 图的表示与深度优先搜索">15 图的表示与深度优先搜索</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/16-%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2%E4%B8%8E%E8%B7%AF%E5%BE%84%E8%BF%98%E5%8E%9F/" title="数据结构 16 · 广度优先搜索与路径还原">16 广度优先搜索与路径还原</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/17-%E6%8B%93%E6%89%91%E6%8E%92%E5%BA%8F%E4%B8%8E%E4%BE%9D%E8%B5%96%E6%A3%80%E6%B5%8B/" title="数据结构 17 · 拓扑排序与依赖检测">17 拓扑排序与依赖检测</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/18-%E4%BC%98%E5%85%88%E9%98%9F%E5%88%97%E4%B8%8EDijkstra%E6%9C%80%E7%9F%AD%E8%B7%AF/" title="数据结构 18 · 优先队列与 Dijkstra 最短路">18 优先队列与 Dijkstra 最短路</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/19-%E5%B9%B6%E6%9F%A5%E9%9B%86%E4%B8%8E%E5%8A%A8%E6%80%81%E8%BF%9E%E9%80%9A%E6%80%A7/" title="数据结构 19 · 并查集与动态连通性">19 并查集与动态连通性</a></li>
+</ul>
+<h2 id="区间查询"><a href="#区间查询" class="headerlink" title="区间查询"></a>区间查询</h2><p>能根据更新方式和合并规则设计区间查询结构。</p>
+<ul>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/20-%E5%89%8D%E7%BC%80%E5%92%8C%E4%B8%8E%E6%A0%91%E7%8A%B6%E6%95%B0%E7%BB%84/" title="数据结构 20 · 前缀和与树状数组">20 前缀和与树状数组</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/21-%E7%BA%BF%E6%AE%B5%E6%A0%91%E4%B8%8E%E5%8C%BA%E9%97%B4%E6%9C%80%E5%A4%A7%E5%80%BC/" title="数据结构 21 · 线段树与区间最大值">21 线段树与区间最大值</a></li>
+</ul>
+<h2 id="综合实践"><a href="#综合实践" class="headerlink" title="综合实践"></a>综合实践</h2><p>能在每次插入、迁移、淘汰后检查两个容器的一致性。</p>
+<ul>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/22-%E7%BB%BC%E5%90%88%E9%A1%B9%E7%9B%AE-LRU%E7%BC%93%E5%AD%98/" title="数据结构 22 · 综合项目：LRU 缓存">22 综合项目：LRU 缓存</a></li>
+</ul>
+<h2 id="进阶专题与验证实验"><a href="#进阶专题与验证实验" class="headerlink" title="进阶专题与验证实验"></a>进阶专题与验证实验</h2><p>建议先掌握第 19 篇的并查集、第 20 篇的树状数组和第 21 篇的线段树。</p>
+<ul>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/23-%E6%87%92%E6%A0%87%E8%AE%B0%E7%BA%BF%E6%AE%B5%E6%A0%91%E4%B8%8E%E4%BB%BF%E5%B0%84%E5%8F%98%E6%8D%A2/" title="数据结构 23 · 懒标记线段树与仿射变换">23 懒标记线段树与仿射变换</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/24-%E6%8C%81%E4%B9%85%E5%8C%96%E7%BA%BF%E6%AE%B5%E6%A0%91%E4%B8%8E%E5%8E%86%E5%8F%B2%E5%8C%BA%E9%97%B4%E7%AC%ACK%E5%B0%8F/" title="数据结构 24 · 持久化线段树与历史区间第 K 小">24 持久化线段树与历史区间第 K 小</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/25-%E5%8F%AF%E5%9B%9E%E6%BB%9A%E5%B9%B6%E6%9F%A5%E9%9B%86%E4%B8%8E%E7%A6%BB%E7%BA%BF%E5%8A%A8%E6%80%81%E8%BF%9E%E9%80%9A%E6%80%A7/" title="数据结构 25 · 可回滚并查集与离线动态连通性">25 可回滚并查集与离线动态连通性</a></li>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/26-%E6%A0%91%E9%93%BE%E5%89%96%E5%88%86%E4%B8%8E%E8%B7%AF%E5%BE%84%E8%81%9A%E5%90%88/" title="数据结构 26 · 树链剖分与路径聚合">26 树链剖分与路径聚合</a></li>
+</ul>
+<hr>
+<ul>
+<li><a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/01-%E5%A4%8D%E6%9D%82%E5%BA%A6%E4%B8%8E%E5%9D%87%E6%91%8A%E5%88%86%E6%9E%90/" title="数据结构 01 · 复杂度与均摊分析">01 复杂度与均摊分析</a></li>
+</ul>
+
+</div>
+
+<!-- post-guide -->
+
+    <div class="post-guide">
+        <div class="item left">
+            
+              <a href="/2026/12/22/%E7%BC%96%E7%A8%8B/SQL/23-%E7%BB%BC%E5%90%88%E9%A1%B9%E7%9B%AE-%E4%BC%9A%E5%91%98%E6%9C%88%E5%BA%A6%E7%BB%8F%E8%90%A5%E6%8A%A5%E8%A1%A8/">
+                  <i class="fa fa-angle-left" aria-hidden="true"></i>
+                  SQL 23 · 综合项目：会员月度经营报表
+              </a>
+            
+        </div>
+        <div class="item right">
+            
+              <a href="/2026/12/22/%E7%BC%96%E7%A8%8B/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/01-%E5%A4%8D%E6%9D%82%E5%BA%A6%E4%B8%8E%E5%9D%87%E6%91%8A%E5%88%86%E6%9E%90/">
+                数据结构 01 · 复杂度与均摊分析
+                <i class="fa fa-angle-right" aria-hidden="true"></i>
+              </a>
+            
+        </div>
+    </div>
+
+
+<!-- comment - giscus -->
+
+
+<!-- goatcounter -->
+
+
+
+
+<!-- comment - valine -->
+
+
+<script>
+	
+	
+</script>
+
+	</div>
+	<div id="footer">
+	<p>
+	©<span id="footerYear-start">2026</span>-<span id="footerYear-end"></span>
+
+	
+        <a href='/' target="_blank">John Doe</a>
+	
+	
+	
+	
+	<br>
+	Theme <a href="//github.com/wujun234/hexo-theme-tree" target="_blank">Tree</a>
+	by <a href="//wujun.me" target="_blank">Wu Jun</a>
+	Powered by <a href="//hexo.io" target="_blank">Hexo</a>
+	</p>
+</div>
+
+
+<script type="text/javascript">
+	document.getElementById('footerYear-end').innerHTML = new Date().getFullYear() + '';
+</script>
+
+
+	<button id="totop-toggle" class="toggle"><i class="fa fa-angle-double-up" aria-hidden="true"></i></button>
+</body>
+</html>
